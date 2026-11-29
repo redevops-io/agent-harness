@@ -1,0 +1,298 @@
+{
+ "attempt_stops": {
+  "done|secs>=0|turns200=False": 41,
+  "done|secs>=2100|turns200=False": 2,
+  "max_seconds|secs>=2100|turns200=False": 20,
+  "max_turns|secs>=0|turns200=True": 24,
+  "max_turns|secs>=2100|turns200=True": 15
+ },
+ "by_final_stop": {
+  "done": {
+   "mean_score": 0.19314832977623675,
+   "mean_turns": 26.162790697674417,
+   "n": 43,
+   "reported_prompt": 31135829,
+   "share": 0.12217771595086793
+  },
+  "max_seconds": {
+   "mean_score": 0.14034089624333526,
+   "mean_turns": 106.33333333333333,
+   "n": 15,
+   "reported_prompt": 56970196,
+   "share": 0.2235523719170372
+  },
+  "max_turns": {
+   "mean_score": 0.10838247338247338,
+   "mean_turns": 200,
+   "n": 22,
+   "reported_prompt": 166734465,
+   "share": 0.6542699121320948
+  }
+ },
+ "max_rollout_score_per_task_over_all_evals": {
+  "bookkeeping_accounting_and_auditing_clerks/task2": 0.34615384615384615,
+  "civil_engineers/task3": 0.0,
+  "computer_and_information_research_scientists/task2": 0.07317073170731707,
+  "mechanical_engineering_technicians/task2": 0.3142857142857143,
+  "medical_and_health_services_managers/task1": 0.21621621621621623,
+  "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.5833333333333334,
+  "social_science_research_assistants/task3": 0.64,
+  "training_and_development_specialists/task1": 0.4444444444444444
+ },
+ "paired_vs_seed": {
+  "0002": {
+   "bootstrap_over_tasks_95": [
+    -0.03618762993762993,
+    0.11788832788832788
+   ],
+   "mean_diff": 0.040844677094677095,
+   "note": "8 tasks, one seed evaluation, four comparisons, no multiplicity correction: descriptive only",
+   "tasks_down": 2,
+   "tasks_equal": 2,
+   "tasks_up": 4
+  },
+  "0003": {
+   "bootstrap_over_tasks_95": [
+    -0.0010487822987823026,
+    0.14734890109890109
+   ],
+   "mean_diff": 0.07431157806157805,
+   "note": "8 tasks, one seed evaluation, four comparisons, no multiplicity correction: descriptive only",
+   "tasks_down": 1,
+   "tasks_equal": 3,
+   "tasks_up": 4
+  },
+  "0004": {
+   "bootstrap_over_tasks_95": [
+    0.026183102745602732,
+    0.24128548534798536
+   ],
+   "mean_diff": 0.12091624113727771,
+   "note": "8 tasks, one seed evaluation, four comparisons, no multiplicity correction: descriptive only",
+   "tasks_down": 1,
+   "tasks_equal": 1,
+   "tasks_up": 6
+  },
+  "0005": {
+   "bootstrap_over_tasks_95": [
+    -0.03934882684882685,
+    0.12741758241758241
+   ],
+   "mean_diff": 0.04652955152955153,
+   "note": "8 tasks, one seed evaluation, four comparisons, no multiplicity correction: descriptive only",
+   "tasks_down": 1,
+   "tasks_equal": 4,
+   "tasks_up": 3
+  }
+ },
+ "per_eval": {
+  "0001": {
+   "all_attempts_actor_prompt": 44503959,
+   "mean_score": 0.10341591591591591,
+   "name": "seed (empty harness)",
+   "repeat_share": 0.7147310989867498,
+   "reported_actor_prompt": 37953180,
+   "rollouts_200_turns": 3,
+   "rollouts_at_or_above_0_5": 0,
+   "rollouts_max_seconds": 4,
+   "rollouts_two_attempts": 1,
+   "task_means": {
+    "bookkeeping_accounting_and_auditing_clerks/task2": 0.0,
+    "civil_engineers/task3": 0.0,
+    "computer_and_information_research_scientists/task2": 0.0,
+    "mechanical_engineering_technicians/task2": 0.0,
+    "medical_and_health_services_managers/task1": 0.21621621621621623,
+    "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.3333333333333333,
+    "social_science_research_assistants/task3": 0.0,
+    "training_and_development_specialists/task1": 0.2777777777777778
+   },
+   "tasks_at_or_above_0_5": 0
+  },
+  "0002": {
+   "all_attempts_actor_prompt": 124838708,
+   "mean_score": 0.14426059301059302,
+   "name": "R1 P1 final-verdict prompt",
+   "repeat_share": 0.7103953147877013,
+   "reported_actor_prompt": 64844341,
+   "rollouts_200_turns": 8,
+   "rollouts_at_or_above_0_5": 0,
+   "rollouts_max_seconds": 1,
+   "rollouts_two_attempts": 9,
+   "task_means": {
+    "bookkeeping_accounting_and_auditing_clerks/task2": 0.11538461538461539,
+    "civil_engineers/task3": 0.0,
+    "computer_and_information_research_scientists/task2": 0.0,
+    "mechanical_engineering_technicians/task2": 0.21428571428571427,
+    "medical_and_health_services_managers/task1": 0.08108108108108109,
+    "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.25,
+    "social_science_research_assistants/task3": 0.16,
+    "training_and_development_specialists/task1": 0.3333333333333333
+   },
+   "tasks_at_or_above_0_5": 0
+  },
+  "0003": {
+   "all_attempts_actor_prompt": 92179810,
+   "mean_score": 0.177727493977494,
+   "name": "R1 P2 data-scrutiny prompt",
+   "repeat_share": 0.685857321652065,
+   "reported_actor_prompt": 52135572,
+   "rollouts_200_turns": 4,
+   "rollouts_at_or_above_0_5": 0,
+   "rollouts_max_seconds": 4,
+   "rollouts_two_attempts": 5,
+   "task_means": {
+    "bookkeeping_accounting_and_auditing_clerks/task2": 0.17307692307692307,
+    "civil_engineers/task3": 0.0,
+    "computer_and_information_research_scientists/task2": 0.0,
+    "mechanical_engineering_technicians/task2": 0.14285714285714285,
+    "medical_and_health_services_managers/task1": 0.10810810810810811,
+    "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.3333333333333333,
+    "social_science_research_assistants/task3": 0.22,
+    "training_and_development_specialists/task1": 0.4444444444444444
+   },
+   "tasks_at_or_above_0_5": 0
+  },
+  "0004": {
+   "all_attempts_actor_prompt": 47169168,
+   "mean_score": 0.22433215705319365,
+   "name": "R2 P1 time-boxed prompt",
+   "repeat_share": 0.48721694667640614,
+   "reported_actor_prompt": 38060826,
+   "rollouts_200_turns": 2,
+   "rollouts_at_or_above_0_5": 2,
+   "rollouts_max_seconds": 4,
+   "rollouts_two_attempts": 2,
+   "task_means": {
+    "bookkeeping_accounting_and_auditing_clerks/task2": 0.23076923076923078,
+    "civil_engineers/task3": 0.0,
+    "computer_and_information_research_scientists/task2": 0.036585365853658534,
+    "mechanical_engineering_technicians/task2": 0.12857142857142856,
+    "medical_and_health_services_managers/task1": 0.17567567567567569,
+    "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.3541666666666667,
+    "social_science_research_assistants/task3": 0.48,
+    "training_and_development_specialists/task1": 0.38888888888888884
+   },
+   "tasks_at_or_above_0_5": 0
+  },
+  "0005": {
+   "all_attempts_actor_prompt": 99595845,
+   "mean_score": 0.14994546744546744,
+   "name": "R2 P2 discrepancy-hunt prompt",
+   "repeat_share": 0.679637325273895,
+   "reported_actor_prompt": 61846571,
+   "rollouts_200_turns": 5,
+   "rollouts_at_or_above_0_5": 0,
+   "rollouts_max_seconds": 2,
+   "rollouts_two_attempts": 5,
+   "task_means": {
+    "bookkeeping_accounting_and_auditing_clerks/task2": 0.23076923076923078,
+    "civil_engineers/task3": 0.0,
+    "computer_and_information_research_scientists/task2": 0.0,
+    "mechanical_engineering_technicians/task2": 0.15714285714285714,
+    "medical_and_health_services_managers/task1": 0.04054054054054054,
+    "secretaries_and_administrative_assistants_except_legal_medical_and_executive/task2": 0.3333333333333333,
+    "social_science_research_assistants/task3": 0.16,
+    "training_and_development_specialists/task1": 0.2777777777777778
+   },
+   "tasks_at_or_above_0_5": 0
+  }
+ },
+ "prompt_followed": {
+  "0001": {
+   "final_message_has_verdict_or_conclusion_heading": 0,
+   "finished_attempts": 9
+  },
+  "0002": {
+   "final_message_has_verdict_or_conclusion_heading": 6,
+   "finished_attempts": 7
+  },
+  "0003": {
+   "final_message_has_verdict_or_conclusion_heading": 4,
+   "finished_attempts": 8
+  },
+  "0004": {
+   "final_message_has_verdict_or_conclusion_heading": 6,
+   "finished_attempts": 10
+  },
+  "0005": {
+   "final_message_has_verdict_or_conclusion_heading": 8,
+   "finished_attempts": 9
+  }
+ },
+ "repeats": {
+  "attempts": 102,
+  "attempts_streak_ge20": 44,
+  "attempts_streak_ge50": 37,
+  "longest_streak": 186,
+  "prompt_all": 408287490,
+  "prompt_on_repeat_turns": 297224457,
+  "repeat_share": 0.6707767077670777,
+  "repeat_turns": 7453,
+  "repeat_with_identical_output": 7229,
+  "streak50_start_after_first_compaction": 9,
+  "streak50_start_before_first_compaction": 28,
+  "streak50_streak_start_turns": [
+   12,
+   12,
+   13,
+   14,
+   14,
+   14,
+   14,
+   16,
+   17,
+   17,
+   17,
+   18,
+   19,
+   19,
+   19,
+   20,
+   20,
+   20,
+   21,
+   21,
+   21,
+   24,
+   24,
+   27,
+   27,
+   28,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   35,
+   36,
+   36,
+   40,
+   62
+  ],
+  "tool_turns": 11111
+ },
+ "rollouts_100_plus_turns": {
+  "mean_score": 0.11911330261448279,
+  "mean_score_rest": 0.18576313586517668,
+  "n": 31,
+  "share_of_reported_prompt": 0.8546375891837282
+ },
+ "same_harness_same_task_two_rollouts": {
+  "max": 0.45833333333333337,
+  "mean_abs_difference": 0.12656238465079928,
+  "pairs": 40,
+  "pairs_differing_by_0_2_or_more": 16
+ },
+ "token_accounting": {
+  "all_attempts_actor_prompt": 408287490,
+  "reported_actor_prompt": 254840490,
+  "reported_equals_all_attempts_among_two_attempt": 0,
+  "reported_equals_last_attempt_only": 22,
+  "rollouts": 80,
+  "rollouts_with_two_attempts": 22,
+  "single_attempt_reported_equals_trajectory": 58,
+  "single_attempt_rollouts": 58,
+  "unreported": 153447000
+ }
+}
